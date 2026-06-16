@@ -1,0 +1,6 @@
+{
+  "name": "Study Planner",
+  "description": "A modern, minimalistic study planner combining smart scheduling, progress tracking, Focus Pomodoro, analytics, and rich markdown notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
